@@ -1,90 +1,89 @@
-<h1>📚 DSA in Kotlin - Master Data Structures & Algorithms</h1>
+<div align="center">
 
-<p>
-Welcome to <strong>DSA in Kotlin</strong>, a clean and structured project aimed at mastering essential <strong>Data Structures</strong> and <strong>Algorithms</strong> using pure <strong>Kotlin</strong>.  
-Built with simplicity and clarity in mind, this project is perfect for interviews, coding contests, and boosting your Kotlin problem-solving skills.
-</p>
-
-<hr/>
-
-<h2>✨ Features</h2>
-
-<ul>
-  <li><strong>Core Algorithms</strong>:  
-    <ul>
-      <li>Binary Search</li>
-      <li>Bubble Sort</li>
-      <li>Selection Sort</li>
-      <li>Insertion Sort</li>
-      <li>Quick Sort</li>
-    </ul>
-  </li>
-  <li><strong>Fundamental Data Structures</strong>:  
-    <ul>
-      <li>Generic Stack Implementation</li>
-      <li>Generic Queue Implementation</li>
-    </ul>
-  </li>
-  <li><strong>Optimized & Readable</strong>: Focusing on clean code and time-space efficiency.</li>
-  <li><strong>Beginner Friendly</strong>: Simple structure for easy learning and practice.</li>
-</ul>
-
-<hr/>
-
-<h2>🎨 Project Highlights</h2>
-
-<ul>
-  <li><strong>Pure Kotlin Implementations</strong>: No third-party dependencies, only standard Kotlin features.</li>
-  <li><strong>Clear Folder Structure</strong>: Algorithms and Data Structures separated neatly.</li>
-  <li><strong>Lightweight and Focused</strong>: Ideal for studying core concepts without distractions.</li>
-  <li><strong>Ready for Interviews</strong>: Designed to help you understand patterns and logic quickly.</li>
-</ul>
-
-<hr/>
-
-<h2>🚀 Technologies Used</h2>
-
-<ul>
-  <li><strong>Language</strong>: Kotlin</li>
-  <li><strong>IDE</strong>: IntelliJ IDEA Ultimate</li>
-  <li><strong>Architecture</strong>: Simple, modular Kotlin files</li>
-</ul>
-
-<hr/>
+<h1>DSA</h1>
 
 </div>
 
-<hr/>
+---
 
-<h2>🛠️ Setup & Installation</h2>
+## Overview
 
-<ol>
-  <li><strong>Clone the Repository</strong>:
-    <pre><code>git clone https://github.com/MohammadAliUstad/DSA.git
-cd DSA-Kotlin</code></pre>
-  </li>
-  <li><strong>Open in IntelliJ IDEA</strong>: Open the project folder and let Gradle sync if needed.</li>
-  <li><strong>Run & Practice</strong>: Open any file, run main functions, and explore the algorithms!</li>
-</ol>
+DSA is a collection of data structures, algorithms and practice problems written in plain Kotlin. It covers the classic sorting and searching algorithms, generic data structures, LeetCode problems and the array section of Striver's DSA Sheet, with clean, readable solutions that are easy to study before an interview.
 
-<hr/>
+---
 
-<h2>🌟 Contributing</h2>
+## ✨ Key Features
 
-<p>
-Contributions are welcome!  
-Feel free to fork the repository, suggest improvements, and create pull requests to make DSA in Kotlin even better.
-</p>
+### Algorithms
+- **Searching:** Binary search and linear search.
+- **Sorting:** Bubble, selection, insertion and quick sort.
 
-<hr/>
+### Data Structures
+- **Generic Stack & Queue:** Push, pop, enqueue, dequeue, peek and more, for any type.
 
-<h2>📞 Contact</h2>
+### Problems
+- **LeetCode:** Merge sorted array, remove element, and removing duplicates from a sorted array.
+- **Striver's DSA Sheet (Arrays):** Largest and second largest element, rotations, moving zeros, union and intersection of sorted arrays, missing numbers, maximum consecutive ones, subarray sums, 2D array search, best time to buy stock and more.
+- **Warm-ups:** FizzBuzz, string reversal and palindromes.
 
-<p>
-Have feedback, ideas, or questions? I’d love to hear from you:<br/>
-📧 <strong>mohammadaliustad@gmail.com</strong>
-</p>
+---
 
-<hr/>
+## Technical Architecture
 
-<p align="center"><strong>Made with 🚀 passion to strengthen coding skills by Yugen Tech</strong></p>
+Each topic is a plain Kotlin file with its own `main` function, so you can run any one on its own.
+
+```text
+Language:             Kotlin
+Dependencies:         None, only the Kotlin standard library
+IDE:                  IntelliJ IDEA
+```
+
+### Project Layout
+
+```text
+src/
+├── myPractice/           Algorithms, data structures and warm-up problems
+├── leetCode/             LeetCode solutions
+└── striversDSASheet/     Striver's DSA Sheet, arrays (easy and medium)
+```
+
+---
+
+## Setup & Installation
+
+### Prerequisites
+
+* IntelliJ IDEA (latest version recommended)
+* JDK 11 or higher
+
+### Steps
+
+1. **Clone the Repository**
+```bash
+git clone https://github.com/MohammadAliUstad/DSA.git
+cd DSA
+```
+
+2. **Run**
+* Open the folder in IntelliJ IDEA
+* Open any file and run its `main` function ▶️
+
+---
+
+## 🤝 Contributing
+
+Pull requests are welcome: fork the repo, make your change on a branch, and open a pull request against `master`.
+
+---
+
+## 📄 License
+
+No license has been chosen for DSA yet, so all rights are reserved for now.
+
+---
+
+## Contact
+
+Found a bug or have an idea? [Open an issue](https://github.com/MohammadAliUstad/DSA/issues) or [send an email](mailto:mohammadaliustad@gmail.com).
+
+DSA is made by [Mohammad Ali Ustad](https://github.com/MohammadAliUstad).
